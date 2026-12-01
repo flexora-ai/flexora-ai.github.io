@@ -29,7 +29,7 @@ const BLOG_POSTS = [
     author: "Prashant Lalwani",
     date: "2026-11-13",
     readMins: 6,
-    image: "assets/images/blog/ai-t-shirt-design-generator-for-print-on-demand.webp",
+    image: "assets/images/blog/ai-t-shirt-design-generator-for-print-on-demand-2027.webp",
     imageAlt: "AI t-shirt design generator for print on demand: a transparent PNG design placed on a shirt mockup",
     icon: "📄",
     published: true,
