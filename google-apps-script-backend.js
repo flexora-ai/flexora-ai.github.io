@@ -141,7 +141,7 @@ function detectMoneyOpportunity(text, topic) {
 }
 
 // -----------------------------------------------------------------------------
-// HELPER 2B: HTML ESCAPING FOR EMAIL SECURITY (PREVENTS HTML INJECTION)
+// HELPER 2B: HTML ESCAPING & SLUG HELPERS
 // -----------------------------------------------------------------------------
 function escapeHtml(str) {
   if (!str) return "";
@@ -151,6 +151,36 @@ function escapeHtml(str) {
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#039;");
+}
+
+function makeSlug(name) {
+  return String(name || "tool")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "") || "tool";
+}
+
+function isDuplicateToolSubmission(sheet, email, toolName, website) {
+  const lastRow = sheet.getLastRow();
+  if (lastRow <= 1) return false;
+  const startRow = Math.max(2, lastRow - 100);
+  const rows = sheet.getRange(startRow, 1, lastRow - startRow + 1, 11).getValues();
+  const normEmail = String(email || "").trim().toLowerCase();
+  const normTool = String(toolName || "").trim().toLowerCase();
+  const normSite = String(website || "").trim().toLowerCase().replace(/\/+$/, "");
+  const cutoffMs = Date.now() - (7 * 24 * 60 * 60 * 1000);
+
+  for (let i = rows.length - 1; i >= 0; i--) {
+    const rowTime = rows[i][0] instanceof Date ? rows[i][0].getTime() : Date.parse(rows[i][0]);
+    if (!isNaN(rowTime) && rowTime < cutoffMs) continue;
+    const rowTool = String(rows[i][1] || "").trim().toLowerCase();
+    const rowSite = String(rows[i][2] || "").trim().toLowerCase().replace(/\/+$/, "");
+    const rowEmail = String(rows[i][10] || "").trim().toLowerCase();
+    if (rowEmail === normEmail && (rowTool === normTool || (normSite && rowSite === normSite))) {
+      return true;
+    }
+  }
+  return false;
 }
 
 // -----------------------------------------------------------------------------
@@ -239,9 +269,17 @@ function handleToolSubmission(ss, data) {
     return;
   }
 
-  // 2. Legitimate Tool Submission
+  // 2. Duplicate Submission Guard (prevents daily repeat spam within 7 days)
+  if (isDuplicateToolSubmission(sheet, submitterEmail, toolName, website)) {
+    Logger.log("Duplicate submission skipped within 7 days: " + toolName + " (" + submitterEmail + ")");
+    return;
+  }
+
+  // 3. Legitimate Tool Submission
   const isPaidFeatured = tier.indexOf("50") > -1 || tier.indexOf("Featured") > -1;
   const oppLabel = isPaidFeatured ? "💰 PAID FEATURED ($50)" : "🤝 Partner Exchange (Free)";
+  const toolSlug = makeSlug(toolName);
+  const previewUrl = `${SITE_URL}/tools/${toolSlug}.html`;
 
   sheet.appendRow([
     timestamp, toolName, website, category, subcategory,
@@ -284,7 +322,7 @@ function handleToolSubmission(ss, data) {
       <div style="background:#161B28;padding:16px;border-radius:8px;border:1px solid #232838;margin-top:20px;">
         <b style="color:#2DE2C8;">Next Steps for Partner Exchange:</b>
         <p style="margin:6px 0 0;font-size:13px;color:#8A90A6;line-height:1.6;">
-          1. Dedicated Preview URL: <code style="color:#2DE2C8;">${SITE_URL}/tools/${toolName.toLowerCase().replace(/[^a-z0-9]/g,'-')}.html</code><br/>
+          1. Dedicated Preview URL: <code style="color:#2DE2C8;">${escapeHtml(previewUrl)}</code><br/>
           2. Send them email: Show them their page and ask them to add your backlink badge.<br/>
           3. Once verified, add to <code style="color:#2DE2C8;">tools-data.js</code> to feature them in the main directory!
         </p>
@@ -302,28 +340,54 @@ function handleToolSubmission(ss, data) {
   // Auto-Confirmation to Submitter (Brand)
   if (submitterEmail && submitterEmail.indexOf("@") > -1) {
     const isPartner = tier.indexOf("Partner") > -1 || tier.indexOf("Exchange") > -1;
-    const clientSubject = `FlexoraAi — We received ${toolName} for review!`;
-    const clientBody = `
+    const safeTool = escapeHtml(toolName);
+    const safeSubmitter = escapeHtml(submitterName);
+    const safePreviewUrl = escapeHtml(previewUrl);
+    const clientSubject = isPartner
+      ? `Action required: Your ${toolName} submission on FlexoraAi`
+      : `FlexoraAi — Featured 1-Year Spotlight received for ${toolName}`;
+
+    const clientBody = isPartner ? `
       <div style="font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;max-width:600px;margin:0 auto;padding:24px;background:#0F131D;color:#F2F4FA;border-radius:12px;border:1px solid #232838;">
-        <h2 style="color:#2DE2C8;margin-top:0;">Thanks for submitting ${toolName}!</h2>
-        <p style="font-size:14.5px;color:#8A90A6;line-height:1.7;">
-          Hi ${submitterName},<br/><br/>
-          We have received your submission for <b>${toolName}</b> on <b>${SITE_NAME}</b> under the <b>${tier}</b> model.
+        <p style="font-size:14.5px;color:#F2F4FA;line-height:1.6;margin-top:0;">
+          Hi ${safeSubmitter},<br/><br/>
+          Thanks for submitting <b>${safeTool}</b> on <a href="${SITE_URL}" style="color:#2DE2C8;text-decoration:none;">FlexoraAi</a>. Your dedicated listing page is being prepared at:<br/>
+          <a href="${safePreviewUrl}" style="color:#2DE2C8;font-weight:bold;">${safePreviewUrl}</a>
         </p>
 
-        <div style="background:#161B28;border:1px solid #232838;border-left:4px solid #2DE2C8;padding:16px;border-radius:8px;margin:20px 0;">
-          <h4 style="margin:0 0 8px;color:#2DE2C8;">What happens next?</h4>
-          <p style="margin:0;font-size:13.5px;color:#8A90A6;line-height:1.7;">
-            ${isPartner 
-              ? "Our editorial team is reviewing your tool. Once approved, we will build your dedicated listing page on <b>flexora-ai.github.io/tools/</b> and reply directly to this email with your live URL and badge embed code to complete the reciprocal link exchange."
-              : "Thank you for choosing the Featured 1-Year Spotlight! Our team will publish your verified spotlight on the homepage within 24 hours. Invoice and confirmation details will follow shortly."}
+        <div style="background:#161B28;border:1px solid #232838;border-left:4px solid #2DE2C8;padding:16px;border-radius:8px;margin:18px 0;">
+          <h4 style="margin:0 0 8px;color:#2DE2C8;">Option 1: Free Partner Listing (Reciprocal Link)</h4>
+          <p style="margin:0 0 10px;font-size:13.5px;color:#8A90A6;line-height:1.6;">
+            Add a pure <b>dofollow</b> link to your FlexoraAi page inside any <b>blog post, article, docs, or knowledge base</b> on your website:
+          </p>
+          <pre style="background:#07090F;padding:10px;border-radius:6px;color:#2DE2C8;font-size:12px;overflow-x:auto;margin:0 0 10px;">&lt;a href="${safePreviewUrl}" target="_blank"&gt;Featured on FlexoraAi&lt;/a&gt;</pre>
+          <p style="margin:0;font-size:12.5px;color:#8A90A6;">
+            Reply with your URL once added. <i>(Unverified submissions without a reply are cleared from the review queue within 48–72 hours.)</i>
           </p>
         </div>
 
-        <p style="font-size:13px;color:#8A90A6;margin-top:24px;">
-          Best regards,<br/>
-          <strong style="color:#F2F4FA;">The FlexoraAi Team</strong><br/>
-          <a href="${SITE_URL}" style="color:#2DE2C8;text-decoration:none;">${SITE_URL}</a>
+        <div style="background:#161B28;border:1px solid #232838;border-left:4px solid #f59e0b;padding:16px;border-radius:8px;margin:18px 0;">
+          <h4 style="margin:0 0 8px;color:#f59e0b;">Option 2: $50 VIP Featured Tier (No Backlink Needed)</h4>
+          <p style="margin:0;font-size:13.5px;color:#8A90A6;line-height:1.6;">
+            Prefer not to add a link? Get our one-time <b>$50 Lifetime VIP package</b>: permanent dofollow backlink to your site, Sticky Top #1–3 category spot for 1 year, feature in our upcoming <i>"Top AI Tools of 2027"</i> guide, and social media shoutout. Just reply <b>"VIP"</b>!
+          </p>
+        </div>
+
+        <p style="font-size:13px;color:#8A90A6;margin-top:20px;margin-bottom:0;">
+          Best,<br/>
+          <strong style="color:#F2F4FA;">Prashant Lalwani</strong> — Founder, <a href="${SITE_URL}" style="color:#2DE2C8;text-decoration:none;">FlexoraAi</a>
+        </p>
+      </div>
+    ` : `
+      <div style="font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;max-width:600px;margin:0 auto;padding:24px;background:#0F131D;color:#F2F4FA;border-radius:12px;border:1px solid #232838;">
+        <h2 style="color:#f59e0b;margin-top:0;">Featured 1-Year Spotlight Received!</h2>
+        <p style="font-size:14.5px;color:#8A90A6;line-height:1.7;">
+          Hi ${safeSubmitter},<br/><br/>
+          Thank you for submitting <b>${safeTool}</b> for the <b>$50 Featured 1-Year Spotlight</b> on <b>${SITE_NAME}</b>. Our team is setting up your priority listing and will reply shortly with your direct checkout link and live placement confirmation.
+        </p>
+        <p style="font-size:13px;color:#8A90A6;margin-top:20px;margin-bottom:0;">
+          Best,<br/>
+          <strong style="color:#F2F4FA;">Prashant Lalwani</strong> — Founder, <a href="${SITE_URL}" style="color:#2DE2C8;text-decoration:none;">FlexoraAi</a>
         </p>
       </div>
     `;
