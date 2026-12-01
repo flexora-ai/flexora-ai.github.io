@@ -2745,7 +2745,7 @@ const BLOG_POSTS = [
     author: "Prashant Lalwani",
     date: "",
     readMins: 8,
-    image: "https://flexora-ai.github.io/assets/free-ai-youtube-thumbnail-maker-no-watermark-2027.webp",
+    image: "https://flexora-ai.github.io/assets/blog/free-ai-youtube-thumbnail-maker-no-watermark-2027.webp",
     imageAlt: "7 best free AI YouTube thumbnail makers with no watermark in 2027",
     icon: "⚙️",
     published: true,
