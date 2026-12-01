@@ -36,6 +36,34 @@ const BLOG_POSTS = [
     featured: false
   },
   {
+    slug: "ai-tattoo-generator-custom-stencil",
+    title: "AI Tattoo Generator and Custom Stencil Guide (2027)",
+    excerpt: "Use AI to explore tattoo ideas and make a clean stencil: which tools export one, what to check before you pay, and why your artist should redraw it.",
+    category: "AI Design Tools",
+    author: "Prashant Lalwani",
+    date: "2026-11-13",
+    readMins: 6,
+    image: "assets/images/blog/ai-tattoo-generator-custom-stencil.webp",
+    imageAlt: "AI tattoo generator custom stencil: a black line-art tattoo design on a white stencil background",
+    icon: "📄",
+    published: true,
+    featured: false
+  },
+  {
+    slug: "best-ai-logo-maker-with-vector-svg-download",
+    title: "Best AI Logo Maker With Vector SVG Download (2027)",
+    excerpt: "Which AI logo makers give you a real vector SVG, what is free and what costs money, and how to check your logo files before you pay.",
+    category: "AI Design Tools",
+    author: "Prashant Lalwani",
+    date: "2026-11-13",
+    readMins: 7,
+    image: "assets/images/blog/best-ai-logo-maker-with-vector-svg-download.webp",
+    imageAlt: "Best AI logo maker with vector SVG download: a logo shown with its scalable vector outline",
+    icon: "📄",
+    published: true,
+    featured: false
+  },
+  {
     slug: "google-ai-tools-guide",
     title: "Google AI Tools Guide: Gemini, NotebookLM, Veo and More",
     excerpt: "A plain guide to Google’s AI tools: Gemini, AI Mode, NotebookLM, AI Studio, Nano Banana, Antigravity and more, what each does and how to choose.",
