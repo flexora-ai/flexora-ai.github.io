@@ -2577,7 +2577,7 @@ const BLOG_POSTS = [
     author: "Prashant Lalwani",
     date: "",
     readMins: 8,
-    image: "https://flexora-ai.github.io/assets/best-ai-logo-maker-with-vector-svg-download-2027.webp",
+    image: "https://flexora-ai.github.io/assets/blog/best-ai-logo-maker-with-vector-svg-download-2027.webp",
     imageAlt: "Best AI logo makers with vector SVG download in 2027 tested and ranked",
     icon: "⚙️",
     published: true,
