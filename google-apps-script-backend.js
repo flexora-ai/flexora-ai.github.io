@@ -275,9 +275,15 @@ function handleToolSubmission(ss, data) {
     return;
   }
 
-  // 3. Legitimate Tool Submission
+  // 3. Automated Submit-Bot Filter (records row in sheet, skips sending email to save Gmail quota)
+  const lowerEmail = String(submitterEmail || "").trim().toLowerCase();
+  const isAutomatedSubmitter = /@(mail\.grokbot\.com|agent\.qq\.com|agentmail\.to)$/i.test(lowerEmail);
+
+  // 4. Legitimate Tool Submission
   const isPaidFeatured = tier.indexOf("50") > -1 || tier.indexOf("Featured") > -1;
-  const oppLabel = isPaidFeatured ? "💰 PAID FEATURED ($50)" : "🤝 Partner Exchange (Free)";
+  const oppLabel = isAutomatedSubmitter
+    ? "🤖 Automated Bot (No Email)"
+    : (isPaidFeatured ? "💰 PAID FEATURED ($50)" : "🤝 Partner Exchange (Free)");
   const toolSlug = makeSlug(toolName);
   const previewUrl = `${SITE_URL}/tools/${toolSlug}.html`;
 
@@ -285,8 +291,13 @@ function handleToolSubmission(ss, data) {
     timestamp, toolName, website, category, subcategory,
     pricing, startingPrice, tier, oppLabel,
     submitterName, submitterEmail, notes, shortDesc, fullDesc,
-    "Pending Review"
+    isAutomatedSubmitter ? "Auto-Submitted (Skip Email)" : "Pending Review"
   ]);
+
+  if (isAutomatedSubmitter) {
+    Logger.log("Automated submitter recorded without email: " + toolName + " (" + submitterEmail + ")");
+    return;
+  }
 
   const newRow = sheet.getLastRow();
   if (isPaidFeatured) {

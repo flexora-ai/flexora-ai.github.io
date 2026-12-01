@@ -424,7 +424,12 @@ footer{border-top:1px solid var(--line); padding:56px 0 28px;}
 <button aria-label="Close" class="modal-close" id="submitModalClose">✕</button>
 <h3>Submit your tool</h3>
 <p class="modal-sub">Free to submit — every tool reviewed by hand.</p>
-<form action="https://formspree.io/f/xzepjrvz" class="mini-form" id="popupSubmitForm" method="POST">
+<form action="https://script.google.com/macros/s/AKfycbyzS--DlkIfG2OFNHZFYBBt47MtIWG9FHJJypyh8UYwBw1E5UukSpmj9MTvi_vwb8id/exec" class="mini-form" id="popupSubmitForm" method="POST">
+<input type="hidden" name="form_type" value="tool_submission"/>
+<div style="display:none !important; position:absolute; left:-9999px; width:0; height:0; opacity:0; pointer-events:none;" aria-hidden="true">
+  <label for="about_submit_hp">Leave this blank</label>
+  <input type="text" id="about_submit_hp" name="website_hp" tabindex="-1" autocomplete="off" value=""/>
+</div>
 <div class="mf-row"><input name="tool_name" placeholder="Tool name" required type="text"/><input name="website" placeholder="Website URL" required type="url"/></div>
 <div class="mf-row">
 <select name="category" required><option disabled selected value="">Category</option><option>Writing</option><option>Image</option><option>Video</option><option>Coding</option><option>SEO</option><option>Audio</option><option>Automation</option><option>Other</option></select>
@@ -494,14 +499,24 @@ modal.addEventListener('click', function(e){ if(e.target === modal) modal.classL
 }
 wireModal('fabSubmit', 'submitModal', 'submitModalClose');
 
+const aboutLoadedAt = Date.now();
 function wireFormspree(formId, successId){
 var form = document.getElementById(formId);
+if(!form) return;
 form.addEventListener('submit', function(e){
 e.preventDefault();
+var fd = new FormData(form);
+var hp = (fd.get('website_hp') || '').trim();
+if (hp.length > 0 || (Date.now() - aboutLoadedAt) < 1200) {
+  form.style.display = 'none';
+  document.getElementById(successId).classList.add('show');
+  form.reset();
+  return;
+}
 var btn = form.querySelector('button[type="submit"]');
 btn.disabled = true; btn.textContent = 'Sending…';
-fetch(form.action, { method:'POST', body:new FormData(form), headers:{'Accept':'application/json'} })
-.then(function(res){ if(res.ok){ form.style.display = 'none'; document.getElementById(successId).classList.add('show'); } })
+fetch(form.action, { method:'POST', body:new URLSearchParams(fd), headers:{'Accept':'application/json'} })
+.then(function(res){ if(res.ok){ form.style.display = 'none'; document.getElementById(successId).classList.add('show'); form.reset(); } else { btn.disabled = false; btn.textContent = 'Try again'; } })
 .catch(function(){ btn.disabled = false; btn.textContent = 'Try again'; });
 });
 }

@@ -780,7 +780,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <span class="eyebrow"><span class="dot"></span>Get in touch</span>
 <h3>Contact us</h3>
 <p class="modal-sub">We usually reply within a day or two.</p>
-<form action="https://formspree.io/f/xyegnwpy" class="mini-form" id="popupContactForm" method="POST">
+<form action="https://script.google.com/macros/s/AKfycbyzS--DlkIfG2OFNHZFYBBt47MtIWG9FHJJypyh8UYwBw1E5UukSpmj9MTvi_vwb8id/exec" class="mini-form" id="popupContactForm" method="POST">
+<input type="hidden" name="form_type" value="contact_inquiry"/>
+<div style="display:none !important; position:absolute; left:-9999px; width:0; height:0; opacity:0; pointer-events:none;" aria-hidden="true">
+  <label for="priv_contact_hp">Leave this blank</label>
+  <input type="text" id="priv_contact_hp" name="website_hp" tabindex="-1" autocomplete="off" value=""/>
+</div>
 <div class="mf-row">
 <input name="name" placeholder="Your name" required="" type="text"/>
 <input name="email" placeholder="Your email" required="" type="email"/>
@@ -801,7 +806,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <span class="eyebrow"><span class="dot"></span>Building an AI tool?</span>
 <h3>Submit your tool</h3>
 <p class="modal-sub">Free to submit — every tool reviewed by hand.</p>
-<form action="https://formspree.io/f/xzepjrvz" class="mini-form" id="popupSubmitForm" method="POST">
+<form action="https://script.google.com/macros/s/AKfycbyzS--DlkIfG2OFNHZFYBBt47MtIWG9FHJJypyh8UYwBw1E5UukSpmj9MTvi_vwb8id/exec" class="mini-form" id="popupSubmitForm" method="POST">
+<input type="hidden" name="form_type" value="tool_submission"/>
+<div style="display:none !important; position:absolute; left:-9999px; width:0; height:0; opacity:0; pointer-events:none;" aria-hidden="true">
+  <label for="priv_submit_hp">Leave this blank</label>
+  <input type="text" id="priv_submit_hp" name="website_hp" tabindex="-1" autocomplete="off" value=""/>
+</div>
 <div class="mf-row">
 <input name="tool_name" placeholder="Tool name" required="" type="text"/>
 <input name="website" placeholder="Website URL" required="" type="url"/>
@@ -1402,18 +1412,27 @@ document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
   wireModal('fabSubmit', 'submitModal', 'submitModalClose');
 })();
 
-// ---- real Formspree submission (works for any form with a data-formspree action) ----
+// ---- Unified Google Apps Script submission with Anti-Bot Armor ----
+const privPageLoaded = Date.now();
 function wireFormspree(formId, successId){
   const form = document.getElementById(formId);
   if(!form) return;
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
+    const fd = new FormData(form);
+    const hp = (fd.get('website_hp') || '').trim();
+    if (hp.length > 0 || (Date.now() - privPageLoaded) < 1200) {
+      form.style.display = 'none';
+      document.getElementById(successId)?.classList.add('show');
+      form.reset();
+      return;
+    }
     const submitBtn = form.querySelector('button[type="submit"]');
     if(submitBtn){ submitBtn.disabled = true; submitBtn.textContent = 'Sending…'; }
     try{
       const res = await fetch(form.action, {
         method: 'POST',
-        body: new FormData(form),
+        body: new URLSearchParams(fd),
         headers: {'Accept': 'application/json'}
       });
       if(res.ok){
