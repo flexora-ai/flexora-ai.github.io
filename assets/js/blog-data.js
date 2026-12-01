@@ -64,6 +64,20 @@ const BLOG_POSTS = [
     featured: false
   },
   {
+    slug: "free-ai-youtube-thumbnail-maker-no-watermark",
+    title: "Free AI YouTube Thumbnail Maker, No Watermark (2027)",
+    excerpt: "Which free AI thumbnail makers export without a watermark, the 1280 by 720 spec, a test to run before you design, and prompts for thumbnails that get clicks.",
+    category: "AI Design Tools",
+    author: "Prashant Lalwani",
+    date: "2026-11-13",
+    readMins: 6,
+    image: "assets/images/blog/free-ai-youtube-thumbnail-maker-no-watermark.webp",
+    imageAlt: "Free AI YouTube thumbnail maker with no watermark: a bold 1280 by 720 thumbnail layout",
+    icon: "📄",
+    published: true,
+    featured: false
+  },
+  {
     slug: "google-ai-tools-guide",
     title: "Google AI Tools Guide: Gemini, NotebookLM, Veo and More",
     excerpt: "A plain guide to Google’s AI tools: Gemini, AI Mode, NotebookLM, AI Studio, Nano Banana, Antigravity and more, what each does and how to choose.",
