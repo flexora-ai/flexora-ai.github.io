@@ -22,6 +22,20 @@ const BLOG_POSTS = [
     featured: true
   },
   {
+    slug: "ai-t-shirt-design-generator-for-print-on-demand",
+    title: "AI T-Shirt Design Generator for Print on Demand (2027)",
+    excerpt: "How to use AI to make print-ready t-shirt designs: 4500 by 5400 files, transparent PNGs, commercial rights, platform rules and a 60-second quality check.",
+    category: "AI Design Tools",
+    author: "Prashant Lalwani",
+    date: "2026-11-13",
+    readMins: 6,
+    image: "assets/images/blog/ai-t-shirt-design-generator-for-print-on-demand.webp",
+    imageAlt: "AI t-shirt design generator for print on demand: a transparent PNG design placed on a shirt mockup",
+    icon: "📄",
+    published: true,
+    featured: false
+  },
+  {
     slug: "google-ai-tools-guide",
     title: "Google AI Tools Guide: Gemini, NotebookLM, Veo and More",
     excerpt: "A plain guide to Google’s AI tools: Gemini, AI Mode, NotebookLM, AI Studio, Nano Banana, Antigravity and more, what each does and how to choose.",
