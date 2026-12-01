@@ -645,7 +645,7 @@ const BLOG_POSTS = [
     author: "Prashant Lalwani",
     date: "",
     readMins: 7,
-    image: "https://flexora-ai.github.io/assets/ai-app-icon-generator-for-ios-and-android-2027.webp",
+    image: "https://flexora-ai.github.io/assets/blog/ai-app-icon-generator-for-ios-and-android-2027.webp",
     imageAlt: "Top 5 AI app icon generators for iOS and Android apps 2027 review",
     icon: "⚙️",
     published: true,
