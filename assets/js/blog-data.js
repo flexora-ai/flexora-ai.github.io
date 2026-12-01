@@ -43,7 +43,7 @@ const BLOG_POSTS = [
     author: "Prashant Lalwani",
     date: "2026-11-13",
     readMins: 6,
-    image: "assets/images/blog/ai-tattoo-generator-custom-stencil.webp",
+    image: "assets/images/blog/ai-tattoo-generator-custom-stencil-2027.webp",
     imageAlt: "AI tattoo generator custom stencil: a black line-art tattoo design on a white stencil background",
     icon: "📄",
     published: true,
