@@ -1945,6 +1945,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://flexora-ai.github.io/tools/bid-control.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://flexora-ai.github.io/tools/bidcontrol.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -2281,6 +2287,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://flexora-ai.github.io/tools/ground-control.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://flexora-ai.github.io/tools/groundcontrol.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -2528,6 +2540,12 @@
   </url>
   <url>
     <loc>https://flexora-ai.github.io/tools/nyan-parlor.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://flexora-ai.github.io/tools/old-photo-restoration.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
