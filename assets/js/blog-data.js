@@ -806,6 +806,20 @@ const BLOG_POSTS = [
     featured: false
   },
   {
+    slug: "ai-event-poster-maker-free-printable-2027",
+    title: "Free AI Event Poster Makers You Can Print (2027 Guide)",
+    excerpt: "Free AI event poster makers you can actually print: compare Canva, Adobe Express and Microsoft Designer, check export limits, and prepare print-ready files.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 5,
+    image: "assets/images/blog/ai-event-poster-maker-free-printable-2027.webp",
+    imageAlt: "Free AI event poster maker with a printable poster layout",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
     slug: "ai-financial-forecasting-tools-for-small-business",
     title: "AI Financial Forecasting Tools for Small Business (2026 Pricing)",
     excerpt: "Which AI tools actually help small businesses forecast revenue and cash flow — and which ones just generate generic corporate filler.",
