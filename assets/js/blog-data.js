@@ -820,6 +820,20 @@ const BLOG_POSTS = [
     featured: false
   },
   {
+    slug: "ai-faceless-youtube-shorts-generator-2027",
+    title: "AI Faceless YouTube Shorts Generators: Tools and Rules (2027)",
+    excerpt: "AI faceless YouTube Shorts generators for 2027: compare tools, learn what YouTube",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 5,
+    image: "assets/images/blog/ai-faceless-youtube-shorts-generator-2027.webp",
+    imageAlt: "AI faceless YouTube Shorts generator workflow with scripts, voiceover and captions",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
     slug: "ai-financial-forecasting-tools-for-small-business",
     title: "AI Financial Forecasting Tools for Small Business (2026 Pricing)",
     excerpt: "Which AI tools actually help small businesses forecast revenue and cash flow — and which ones just generate generic corporate filler.",
