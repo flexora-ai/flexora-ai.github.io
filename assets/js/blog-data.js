@@ -722,6 +722,20 @@ const BLOG_POSTS = [
     featured: false
   },
   {
+    slug: "ai-coloring-book-page-generator-for-kdp-2027",
+    title: "AI Coloring Book Page Generators for KDP: 2027 Guide",
+    excerpt: "AI coloring book page generators for Amazon KDP: how to make print-ready 8.5x11 pages, meet the 300 DPI rule and handle Amazon",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 5,
+    image: "assets/images/blog/ai-coloring-book-page-generator-for-kdp-2027.webp",
+    imageAlt: "AI coloring book page generator for KDP with print-ready line art pages",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
     slug: "ai-content-repurposing-tools-for-small-business",
     title: "AI Content Repurposing Tools for Small Business (2026)",
     excerpt: "Turn one blog post or video into a week of content — the AI repurposing workflow that doesn",
