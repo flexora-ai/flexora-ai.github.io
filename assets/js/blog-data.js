@@ -2444,6 +2444,20 @@ const BLOG_POSTS = [
     featured: false
   },
   {
+    slug: "auto-subtitle-generator-for-reels-free-no-watermark-2027",
+    title: "Free Auto Subtitle Generators for Reels With No Watermark",
+    excerpt: "Free auto subtitle generators for Instagram Reels with no watermark: compare Instagram captions, CapCut, Edits, VN and Subtitle Edit, plus proofreading tips.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 5,
+    image: "assets/images/blog/auto-subtitle-generator-for-reels-free-no-watermark-2027.webp",
+    imageAlt: "Free auto subtitle generator for Reels showing captions on a vertical video",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
     slug: "beginners-guide-to-ai-tools-for-small-business",
     title: "Beginner",
     excerpt: "A no-jargon starting point for small business owners who haven",
