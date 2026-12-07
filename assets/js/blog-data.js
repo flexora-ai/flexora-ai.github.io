@@ -666,6 +666,20 @@ const BLOG_POSTS = [
     featured: false
   },
   {
+    slug: "ai-b-roll-generator-for-video-editors-2027",
+    title: "AI B-Roll Generators for Video Editors: Free Plans Compared",
+    excerpt: "Compare AI B-roll generators for video editors: free plans on Runway, Kling, Pika, Luma and Veo, commercial limits, prompts and how to use AI footage honestly.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 5,
+    image: "assets/images/blog/ai-b-roll-generator-for-video-editors-2027.webp",
+    imageAlt: "AI B-roll generator for video editors with generated cutaway clips on a timeline",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
     slug: "ai-business-name-generator",
     title: "AI Business Name Generator: Does It Actually Work? (2026)",
     excerpt: "What an AI business name generator can and can",
