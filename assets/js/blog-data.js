@@ -610,6 +610,20 @@ const BLOG_POSTS = [
     featured: false
   },
   {
+    slug: "ai-4k-video-upscaler-software-free-download-2027",
+    title: "Free AI 4K Video Upscaler Software: What Is Safe to Download",
+    excerpt: "Free AI 4K video upscaler software explained: Video2X, DaVinci Resolve, Topaz and others, hardware needs, honest limits and how to avoid cracked downloads.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 5,
+    image: "assets/images/blog/ai-4k-video-upscaler-software-free-download-2027.webp",
+    imageAlt: "Free AI 4K video upscaler software showing a before and after frame",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
     slug: "ai-agents-for-small-business",
     title: "AI Agents for Small Business: What They Actually Are (Beyond the Hype)",
     excerpt: "A clear-eyed explanation of AI agents for small business — what makes them different from a chatbot, and whether you actually need one yet.",
