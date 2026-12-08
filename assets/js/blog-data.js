@@ -8,6 +8,48 @@
 
 const BLOG_POSTS = [
   {
+    slug: "best-product-hunt-alternatives-for-ai-tools-2027",
+    title: "7 Best Product Hunt Alternatives for AI Tools (2027)",
+    excerpt: "Compare the top 7 Product Hunt alternatives to launch AI tools in 2027. Get consistent organic traffic, SaaS backlinks, and early adopters without 24-hour burnout.",
+    category: "Founders",
+    author: "Prashant Lalwani",
+    date: "2026-12-08",
+    readMins: 9,
+    image: "assets/images/blog/best-product-hunt-alternatives-for-ai-tools-2027.webp",
+    imageAlt: "7 Best Product Hunt Alternatives for AI Tools in 2027: staggered multi-platform launch strategy",
+    icon: "🚀",
+    published: true,
+    featured: true
+  },
+  {
+    slug: "how-to-get-dofollow-backlinks-for-saas-2027",
+    title: "How to Get Dofollow Backlinks for AI SaaS (2027 Playbook)",
+    excerpt: "Practical 2027 playbook for earning dofollow backlinks for AI &amp; B2B SaaS tools using curated directories, comparison placements, and free micro-tools.",
+    category: "Founders",
+    author: "Prashant Lalwani",
+    date: "2026-12-08",
+    readMins: 8,
+    image: "assets/images/blog/how-to-get-dofollow-backlinks-for-saas-2027.webp",
+    imageAlt: "How to get high-quality dofollow backlinks for AI SaaS in 2027",
+    icon: "🚀",
+    published: true,
+    featured: false
+  },
+  {
+    slug: "where-to-submit-ai-tools-for-backlinks-2027",
+    title: "Where to Submit AI Tools for Backlinks (2027: 15 Sites)",
+    excerpt: "Discover 15 high-authority AI directories where you can submit your AI tool for dofollow backlinks, founder traffic, and fast indexing in 2027.",
+    category: "Founders",
+    author: "Prashant Lalwani",
+    date: "2026-12-08",
+    readMins: 8,
+    image: "assets/images/blog/where-to-submit-ai-tools-for-backlinks-2027.webp",
+    imageAlt: "Where to Submit AI Tools for Backlinks in 2027: 15 High-DA Launch Sites",
+    icon: "🚀",
+    published: true,
+    featured: false
+  },
+  {
     slug: "ai-app-icon-generator-for-ios-and-android",
     title: "AI App Icon Generator for iOS and Android (2027)",
     excerpt: "Use AI to design an app icon, then export the right files for iOS and Android: Apple’s Icon Composer, adaptive icons, Play Store specs and prompts.",
@@ -19,7 +61,7 @@ const BLOG_POSTS = [
     imageAlt: "AI app icon generator for iOS and Android: an icon shown in layers for Apple and Android home screens",
     icon: "📄",
     published: true,
-    featured: true
+    featured: false
   },
   {
     slug: "ai-t-shirt-design-generator-for-print-on-demand",
@@ -610,6 +652,20 @@ const BLOG_POSTS = [
     featured: false
   },
   {
+    slug: "ai-3d-packaging-mockup-generator-free-2027",
+    title: "Top Free AI 3D Packaging &amp; Box Mockup Generators (2027)",
+    excerpt: "Compare the best free AI 3D packaging and box mockup generators in 2027. Create realistic Shopify boxes, pouches, and bottle renders without Blender skills.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 7,
+    image: "assets/images/blog/ai-3d-packaging-mockup-generator-free-2027.webp",
+    imageAlt: "Top free AI 3D packaging and box mockup generators in 2027",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
     slug: "ai-4k-video-upscaler-software-free-download-2027",
     title: "Free AI 4K Video Upscaler Software: What Is Safe to Download",
     excerpt: "Free AI 4K video upscaler software explained: Video2X, DaVinci Resolve, Topaz and others, hardware needs, honest limits and how to avoid cracked downloads.",
@@ -647,20 +703,6 @@ const BLOG_POSTS = [
     readMins: 10,
     image: "assets/images/blog/ai-analytics-tools-for-small-business.webp",
     imageAlt: "AI analytics tools for small business - continuous tracking dashboards versus one-time analysis",
-    icon: "⚙️",
-    published: true,
-    featured: false
-  },
-  {
-    slug: "ai-app-icon-generator-for-ios-and-android-2027",
-    title: "Top 5 AI App Icon Generators for iOS &amp; Android Apps (2027 Review)",
-    excerpt: "Top 5 AI app icon generators for iOS and Android apps in 2027. Compare 1024x1024 App Store exports, adaptive Android masks, vector SVG output, and pricing.",
-    category: "Guide",
-    author: "Prashant Lalwani",
-    date: "",
-    readMins: 7,
-    image: "https://flexora-ai.github.io/assets/blog/ai-app-icon-generator-for-ios-and-android-2027.webp",
-    imageAlt: "Top 5 AI app icon generators for iOS and Android apps 2027 review",
     icon: "⚙️",
     published: true,
     featured: false
@@ -877,8 +919,8 @@ const BLOG_POSTS = [
   },
   {
     slug: "ai-font-pairing-tools",
-    title: "AI Font Pairing Tools: Which Ones Are Worth Your Time in 2026",
-    excerpt: "How AI font pairing tools actually work, where they get it wrong, and how to pick a pairing that holds up across a real site instead of just looking good in a screenshot.",
+    title: "Best AI Font Pairing Tools for Web Design (2027 Guide)",
+    excerpt: "Compare the best AI font pairing tools in 2027. Test typography legibility, licensing, and web font weights across real websites before you launch.",
     category: "Guide",
     author: "Prashant Lalwani",
     date: "",
@@ -975,8 +1017,8 @@ const BLOG_POSTS = [
   },
   {
     slug: "ai-meeting-transcription-tools",
-    title: "AI Meeting Transcription Tools: What Actually Matters When Choosing One",
-    excerpt: "What to actually look for in an AI meeting transcription tool — accuracy, privacy, and integration — beyond the feature list.",
+    title: "Best AI Meeting Transcription &amp; Summary Tools (2027 Guide)",
+    excerpt: "Compare the best AI meeting transcription and extractive summary tools in 2027 (Otter, Fireflies, tl;dv, Zoom &amp; Meet) for accuracy, privacy &amp; CRM sync.",
     category: "Guide",
     author: "Prashant Lalwani",
     date: "",
@@ -2081,8 +2123,8 @@ const BLOG_POSTS = [
   },
   {
     slug: "ai-tools-for-infographic-creation",
-    title: "AI Tools for Infographic Creation (Turning Data Into Something People Read)",
-    excerpt: "How AI tools help small businesses turn raw data or a wall of text into an infographic people actually stop to read.",
+    title: "Best AI Infographic Makers for Business Data (2027 Guide)",
+    excerpt: "Compare the best AI infographic tools in 2027 for business data accuracy. Turn reports and spreadsheets into clean visual charts without data hallucination.",
     category: "Guide",
     author: "Prashant Lalwani",
     date: "",
@@ -2109,8 +2151,8 @@ const BLOG_POSTS = [
   },
   {
     slug: "ai-tools-for-mockup-generation",
-    title: "AI Tools for Mockup Generation: 2026 Comparison Guide",
-    excerpt: "Compare AI tools for mockup generation in 2026: how they work, where they look fake, and how to pick a mockup that actually reads as a real product.",
+    title: "Best AI Tools for Mockup Generation (2027 Comparison Guide)",
+    excerpt: "Compare the best AI tools for product &amp; 3D mockup generation in 2027. Avoid the fake pasted-on look, test clean SVG wraps, and export studio-ready assets.",
     category: "Guide",
     author: "Prashant Lalwani",
     date: "",
@@ -2165,8 +2207,8 @@ const BLOG_POSTS = [
   },
   {
     slug: "ai-tools-for-presentation-design",
-    title: "AI Tools for Presentation Design (Decks That Don",
-    excerpt: "How to use AI presentation tools to build a deck fast without it looking like every other AI-generated slide deck.",
+    title: "Best AI Presentation Design Tools (Custom Decks 2027)",
+    excerpt: "Compare the best AI presentation tools in 2027 that build custom pitch and business decks without looking like every other AI slide template.",
     category: "Guide",
     author: "Prashant Lalwani",
     date: "",
@@ -2249,8 +2291,8 @@ const BLOG_POSTS = [
   },
   {
     slug: "ai-tools-for-startup-founders",
-    title: "AI Tools for Startup Founders: The 2026 Playbook",
-    excerpt: "The AI tools startup founders actually keep past month two. Stack by stage, real cost math, and the tools we cancelled. Based on 10 founder interviews.",
+    title: "Best AI Tools for Startup Founders (2027 Playbook)",
+    excerpt: "The best AI tools startup founders keep past month two in 2027. Tested stack by stage, real cost math, and what lean teams skip. Based on 10 founder audits.",
     category: "Guide",
     author: "FlexoraAi Team",
     date: "",
@@ -2361,8 +2403,8 @@ const BLOG_POSTS = [
   },
   {
     slug: "ai-tools-for-writing-job-listings",
-    title: "AI Tools for Writing Job Listings That Get Applicants (2026)",
-    excerpt: "Which AI tools actually help small businesses write job listings that attract the right applicants — and which ones just generate generic corporate filler.",
+    title: "Best AI Tools for Writing Job Ads &amp; Listings (2027)",
+    excerpt: "Compare the best AI tools in 2027 to write job ads, screen applicants faster, and remove corporate filler so qualified candidates actually apply.",
     category: "Guide",
     author: "Prashant Lalwani",
     date: "",
@@ -2473,8 +2515,8 @@ const BLOG_POSTS = [
   },
   {
     slug: "best-ai-automation-tools-under-50-dollars-a-month-for-small-business",
-    title: "Best AI Automation Tools Under $50/Month for Small Business (2026)",
-    excerpt: "A realistic small-business automation stack for under $50 a month — what to actually pay for, and what to keep on the free tier.",
+    title: "Best AI Automation Tools Under $50/Month (2027 Stack)",
+    excerpt: "Build a complete small-business AI automation stack under $50/month in 2027. Compare Make, Zapier, n8n &amp; free tiers without overlapping subscriptions.",
     category: "Guide",
     author: "Prashant Lalwani",
     date: "",
@@ -2654,20 +2696,6 @@ const BLOG_POSTS = [
     featured: false
   },
   {
-    slug: "best-ai-logo-maker-with-vector-svg-download-2027",
-    title: "Best AI Logo Makers with Vector SVG Download in 2027 (Tested &amp; Ranked)",
-    excerpt: "Compare the best AI logo makers with true vector SVG download in 2027. Tested for clean Bezier paths, EPS/PDF exports, commercial rights, and startup pricing.",
-    category: "Guide",
-    author: "Prashant Lalwani",
-    date: "",
-    readMins: 8,
-    image: "https://flexora-ai.github.io/assets/blog/best-ai-logo-maker-with-vector-svg-download-2027.webp",
-    imageAlt: "Best AI logo makers with vector SVG download in 2027 tested and ranked",
-    icon: "⚙️",
-    published: true,
-    featured: false
-  },
-  {
     slug: "best-ai-name-generator-tools",
     title: "Best AI Name Generator Tools, Compared Honestly (2026)",
     excerpt: "A straight comparison of the AI name generator tools worth trying, without the usual",
@@ -2831,20 +2859,6 @@ const BLOG_POSTS = [
     readMins: 6,
     image: "assets/images/blog/free-ai-voice-cloning-tool-for-creators-2027.webp",
     imageAlt: "Free AI voice cloning tool for creators showing a waveform and microphone",
-    icon: "⚙️",
-    published: true,
-    featured: false
-  },
-  {
-    slug: "free-ai-youtube-thumbnail-maker-no-watermark-2027",
-    title: "7 Best Free AI YouTube Thumbnail Makers with No Watermark (2027)",
-    excerpt: "Compare the 7 best free AI YouTube thumbnail makers with no watermark in 2027. Tested for 1280x720 HD exports, crisp bold text, face swaps, and click-through rate.",
-    category: "Guide",
-    author: "Prashant Lalwani",
-    date: "",
-    readMins: 8,
-    image: "https://flexora-ai.github.io/assets/blog/free-ai-youtube-thumbnail-maker-no-watermark-2027.webp",
-    imageAlt: "7 best free AI YouTube thumbnail makers with no watermark in 2027",
     icon: "⚙️",
     published: true,
     featured: false
