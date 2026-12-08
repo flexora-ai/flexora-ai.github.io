@@ -111,14 +111,17 @@ User-agent: meta-externalagent
 Allow: /
 
 # ---------------------------------------------------------
-# Crawl-rate and Scraper Protection
+# SEO Analytics & Directory Discovery Crawlers (for Partner Verification)
 # ---------------------------------------------------------
 User-agent: SemrushBot
-Disallow: /
+Allow: /
 
 User-agent: AhrefsBot
-Disallow: /
+Allow: /
 
+# ---------------------------------------------------------
+# Scraper Protection
+# ---------------------------------------------------------
 User-agent: MJ12bot
 Disallow: /
 
