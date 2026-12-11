@@ -1,0 +1,38 @@
+name: Daily IndexNow Submission
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'blog/**'
+      - 'sitemap.xml'
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Submit sitemap URLs to IndexNow
+        run: |
+          KEY=$(tr -d '[:space:]' < 2e3a894a25c4839.txt)
+          URLS=$(grep -oP '(?<=<loc>)[^<]+' sitemap.xml | jq -R . | jq -s .)
+          PAYLOAD=$(jq -n \
+            --arg host "flexora-ai.github.io" \
+            --arg key "$KEY" \
+            --arg keyLocation "https://flexora-ai.github.io/2e3a894a25c4839.txt" \
+            --argjson urlList "$URLS" \
+            '{host: $host, key: $key, keyLocation: $keyLocation, urlList: $urlList}')
+          STATUS=$(curl -s -o /tmp/indexnow_resp.txt -w "%{http_code}" -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d "$PAYLOAD")
+          echo "IndexNow HTTP status: $STATUS"
+          cat /tmp/indexnow_resp.txt || true
+          if [ "$STATUS" != "200" ] && [ "$STATUS" != "202" ]; then
+            exit 1
+          fi
