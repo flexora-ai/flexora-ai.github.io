@@ -119,13 +119,25 @@ Allow: /
 User-agent: AhrefsBot
 Allow: /
 
+User-agent: rogerbot
+Allow: /
+
+User-agent: dotbot
+Allow: /
+
+User-agent: SeznamBot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Screaming Frog SEO Spider
+Allow: /
+
 # ---------------------------------------------------------
 # Scraper Protection
 # ---------------------------------------------------------
 User-agent: MJ12bot
-Disallow: /
-
-User-agent: DotBot
 Disallow: /
 
 # ---------------------------------------------------------
