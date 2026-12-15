@@ -50,6 +50,20 @@ const BLOG_POSTS = [
     featured: false
   },
   {
+    slug: "ai-crm-data-enrichment-tools-for-b2b-2027",
+    title: "Best AI CRM Data Enrichment & Lead Cleanup Tools (2027)",
+    excerpt: "Compare the best AI CRM data enrichment and lead cleanup tools in 2027. Fix missing job titles, stale emails, and duplicate accounts automatically.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "2026-12-09",
+    readMins: 8,
+    image: "assets/images/blog/ai-crm-data-enrichment-tools-for-b2b-2027.webp",
+    imageAlt: "",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
     slug: "ai-customer-support-ticket-triage-tools-2027",
     title: "Best AI Customer Support Ticket Triage Tools (2027)",
     excerpt: "Compare the best AI customer support ticket triage and auto-tagging tools in 2027. Route billing, bug, and refund tickets faster without bad auto-replies.",
