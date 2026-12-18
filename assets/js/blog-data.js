@@ -8,6 +8,20 @@
 
 const BLOG_POSTS = [
   {
+    slug: "ai-tools-for-building-online-brand-2027",
+    title: "Best AI Tools for Building an Online Brand in 2027 (Tested &amp; Ranked)",
+    excerpt: "Compare the best AI tools for building an online brand in 2027. Tested for visual identity, brand voice, website launch, and social growth.",
+    category: "Design &amp; Branding",
+    author: "Prashant Lalwani",
+    date: "2026-12-18",
+    readMins: 7,
+    image: "assets/images/blog/ai-tools-for-building-online-brand-2027.webp",
+    imageAlt: "Best AI tools for building an online brand in 2027",
+    icon: "📄",
+    published: true,
+    featured: true
+  },
+  {
     slug: "ai-ad-banner-generator-for-facebook-and-instagram-2027",
     title: "Best AI Ad Banner Generators for Meta & Instagram (2027)",
     excerpt: "Compare the top AI ad banner generators for Facebook & Instagram in 2027 (AdCreative.ai, Predis, Canva, Creatopy) for CTR testing, batch sizes & sizing.",
@@ -19,7 +33,7 @@ const BLOG_POSTS = [
     imageAlt: "Best AI ad banner generators for Facebook and Instagram campaigns in 2027",
     icon: "🧑‍💻",
     published: true,
-    featured: true
+    featured: false
   },
   {
     slug: "ai-cold-email-personalization-tools-for-b2b-2027",
@@ -1142,6 +1156,20 @@ const BLOG_POSTS = [
     featured: false
   },
   {
+    slug: "ai-app-icon-generator-for-ios-and-android-2027",
+    title: "Top 5 AI App Icon Generators for iOS &amp; Android Apps (2027 Review)",
+    excerpt: "Discover the top 5 AI app icon generators for iOS App Store and Google Play in 2027. Export 1024x1024 PNGs and adaptive icons fast.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 8,
+    image: "assets/images/blog/ai-app-icon-generator-for-ios-and-android-2027.webp",
+    imageAlt: "Top 5 AI App Icon Generators for iOS &amp; Android Apps (2027 Review)",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
     slug: "ai-b-roll-generator-for-video-editors-2027",
     title: "AI B-Roll Generators for Video Editors: Free Plans Compared",
     excerpt: "Compare AI B-roll generators for video editors: free plans on Runway, Kling, Pika, Luma and Veo, commercial limits, prompts and how to use AI footage honestly.",
@@ -1809,6 +1837,34 @@ const BLOG_POSTS = [
     readMins: 10,
     image: "assets/images/blog/ai-summarization-tools-for-small-business.webp",
     imageAlt: "AI summarization tools for small business - saving time on meetings, documents, reviews, and emails",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
+    slug: "ai-t-shirt-design-generator-for-print-on-demand-2027",
+    title: "Best AI T-Shirt Design Generators for Print-on-Demand (2027 Guide)",
+    excerpt: "Best AI t-shirt design generators for Printify, Merch by Amazon, and Etsy in 2027. Export transparent 300 DPI PNGs.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 8,
+    image: "assets/images/blog/ai-t-shirt-design-generator-for-print-on-demand-2027.webp",
+    imageAlt: "Best AI T-Shirt Design Generators for Print-on-Demand (2027 Guide)",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
+    slug: "ai-tattoo-generator-custom-stencil-2027",
+    title: "Top AI Tattoo Generators to Create Custom Stencils in 2027",
+    excerpt: "Create clean black-and-white custom tattoo stencils with AI in 2027. Compare line-art accuracy, style presets, and stencil exports.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 8,
+    image: "assets/images/blog/ai-tattoo-generator-custom-stencil-2027.webp",
+    imageAlt: "Top AI Tattoo Generators to Create Custom Stencils in 2027",
     icon: "⚙️",
     published: true,
     featured: false
@@ -2920,6 +2976,20 @@ const BLOG_POSTS = [
     featured: false
   },
   {
+    slug: "ats-friendly-ai-resume-builder-free-download-2027",
+    title: "Top ATS-Friendly AI Resume Builders with Free PDF Download (2027)",
+    excerpt: "Build an ATS-friendly resume with AI and download a clean PDF for free in 2027. Tested against real applicant tracking systems.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 8,
+    image: "assets/images/blog/ats-friendly-ai-resume-builder-free-download-2027.webp",
+    imageAlt: "Top ATS-Friendly AI Resume Builders with Free PDF Download (2027)",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
     slug: "auto-subtitle-generator-for-reels-free-no-watermark-2027",
     title: "Free Auto Subtitle Generators for Reels With No Watermark",
     excerpt: "Free auto subtitle generators for Instagram Reels with no watermark: compare Instagram captions, CapCut, Edits, VN and Subtitle Edit, plus proofreading tips.",
@@ -2943,6 +3013,20 @@ const BLOG_POSTS = [
     readMins: 10,
     image: "assets/images/blog/beginners-guide-to-ai-tools-for-small-business.webp",
     imageAlt: "Beginner",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
+    slug: "best-ai-api-gateways-and-model-routers-2027",
+    title: "Best AI API Gateways &amp; Unified Model Routers for Developers (2027)",
+    excerpt: "Access GPT, Claude, Gemini, and AI video/image models through one unified API key in 2027. Compare 01Router, OpenRouter, and MonkeyAI.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 8,
+    image: "assets/images/blog/best-ai-api-gateways-and-model-routers-2027.webp",
+    imageAlt: "Best AI API Gateways &amp; Unified Model Routers for Developers (2027)",
     icon: "⚙️",
     published: true,
     featured: false
@@ -2985,6 +3069,20 @@ const BLOG_POSTS = [
     readMins: 7,
     image: "assets/images/blog/best-ai-logo-design.webp",
     imageAlt: "Best AI logo design tools comparison",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
+    slug: "best-ai-headshot-generators-for-linkedin-2027",
+    title: "Best AI Headshot Generators for LinkedIn &amp; Teams in 2027",
+    excerpt: "Compare the best AI headshot generators for LinkedIn, resumes, and corporate teams in 2027. Turn one selfie into studio portraits.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 8,
+    image: "assets/images/blog/best-ai-headshot-generators-for-linkedin-2027.webp",
+    imageAlt: "Best AI Headshot Generators for LinkedIn &amp; Teams in 2027",
     icon: "⚙️",
     published: true,
     featured: false
@@ -3130,6 +3228,34 @@ const BLOG_POSTS = [
     featured: false
   },
   {
+    slug: "best-ai-logo-maker-with-vector-svg-download-2027",
+    title: "Best AI Logo Makers with Vector SVG Download in 2027 (Tested &amp; Ranked)",
+    excerpt: "Compare the best AI logo makers with clean vector SVG download in 2027. Tested for typography, scalability, and commercial brand kits.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 8,
+    image: "assets/images/blog/best-ai-logo-maker-with-vector-svg-download-2027.webp",
+    imageAlt: "Best AI Logo Makers with Vector SVG Download in 2027 (Tested &amp; Ranked)",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
+    slug: "best-ai-meme-video-generators-for-tiktok-2027",
+    title: "Best AI Meme Video Generators for TikTok &amp; Reels (2027)",
+    excerpt: "Put yourself or a friend into trending TikTok and Reels AI meme videos in seconds with no editing skills.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 8,
+    image: "assets/images/blog/best-ai-meme-video-generators-for-tiktok-2027.webp",
+    imageAlt: "Best AI Meme Video Generators for TikTok &amp; Reels (2027)",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
     slug: "best-ai-name-generator-tools",
     title: "Best AI Name Generator Tools, Compared Honestly (2026)",
     excerpt: "A straight comparison of the AI name generator tools worth trying, without the usual",
@@ -3139,6 +3265,62 @@ const BLOG_POSTS = [
     readMins: 6,
     image: "assets/images/blog/best-ai-name-generator-tools.webp",
     imageAlt: "Best AI name generator tools compared honestly",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
+    slug: "best-ai-photo-restoration-tools-free-2027",
+    title: "Best AI Photo Restoration &amp; Colorization Tools (2027 Guide)",
+    excerpt: "Restore faded, scratched, and black-and-white family photos with AI in 2027. Compare free previews and HD exports.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 8,
+    image: "assets/images/blog/best-ai-photo-restoration-tools-free-2027.webp",
+    imageAlt: "Best AI Photo Restoration &amp; Colorization Tools (2027 Guide)",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
+    slug: "best-ai-rap-and-song-generators-2027",
+    title: "Best AI Rap &amp; Song Generators for Creators in 2027",
+    excerpt: "Turn a photo or four lines of lyrics into a lip-synced AI rap video or full song in 2027. Compare GoatRap, Suno, and HitWeave.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 8,
+    image: "assets/images/blog/best-ai-rap-and-song-generators-2027.webp",
+    imageAlt: "Best AI Rap &amp; Song Generators for Creators in 2027",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
+    slug: "best-ai-sound-effects-generators-for-video-2027",
+    title: "Best AI Sound Effects (SFX) Generators for Video &amp; Games (2027)",
+    excerpt: "Generate custom royalty-free sound effects from text prompts for YouTube videos, indie games, and apps in 2027.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 8,
+    image: "assets/images/blog/best-ai-sound-effects-generators-for-video-2027.webp",
+    imageAlt: "Best AI Sound Effects (SFX) Generators for Video &amp; Games (2027)",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
+    slug: "best-ai-storyboard-and-film-generators-2027",
+    title: "Best AI Storyboard &amp; Multi-Scene Film Generators (2027)",
+    excerpt: "Turn a short story into a screenplay, storyboard, and multi-scene AI film with consistent characters in 2027.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 8,
+    image: "assets/images/blog/best-ai-storyboard-and-film-generators-2027.webp",
+    imageAlt: "Best AI Storyboard &amp; Multi-Scene Film Generators (2027)",
     icon: "⚙️",
     published: true,
     featured: false
@@ -3209,6 +3391,34 @@ const BLOG_POSTS = [
     readMins: 8,
     image: "assets/images/blog/best-ai-video-editor-for-youtube-shorts.webp",
     imageAlt: "Best AI video editor for YouTube Shorts comparison 2027",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
+    slug: "best-ai-video-script-and-transcript-extractors-2027",
+    title: "Best AI Video Script &amp; Transcript Extractors (2027 Guide)",
+    excerpt: "Extract clean, editable transcripts, scripts, and subtitles from any video link or upload in 2027.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 8,
+    image: "assets/images/blog/best-ai-video-script-and-transcript-extractors-2027.webp",
+    imageAlt: "Best AI Video Script &amp; Transcript Extractors (2027 Guide)",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
+    slug: "best-ai-virtual-staging-tools-for-real-estate-2027",
+    title: "Best AI Virtual Staging Tools for Real Estate &amp; Airbnb (2027)",
+    excerpt: "Stage empty rooms with photorealistic furniture in seconds using AI virtual staging tools in 2027.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 8,
+    image: "assets/images/blog/best-ai-virtual-staging-tools-for-real-estate-2027.webp",
+    imageAlt: "Best AI Virtual Staging Tools for Real Estate &amp; Airbnb (2027)",
     icon: "⚙️",
     published: true,
     featured: false
@@ -3293,6 +3503,20 @@ const BLOG_POSTS = [
     readMins: 6,
     image: "assets/images/blog/free-ai-voice-cloning-tool-for-creators-2027.webp",
     imageAlt: "Free AI voice cloning tool for creators showing a waveform and microphone",
+    icon: "⚙️",
+    published: true,
+    featured: false
+  },
+  {
+    slug: "free-ai-youtube-thumbnail-maker-no-watermark-2027",
+    title: "7 Best Free AI YouTube Thumbnail Makers with No Watermark (2027)",
+    excerpt: "Create high-CTR YouTube thumbnails without watermarks in 2027. Compare the 7 best free AI thumbnail makers for creators.",
+    category: "Guide",
+    author: "Prashant Lalwani",
+    date: "",
+    readMins: 8,
+    image: "assets/images/blog/free-ai-youtube-thumbnail-maker-no-watermark-2027.webp",
+    imageAlt: "7 Best Free AI YouTube Thumbnail Makers with No Watermark (2027)",
     icon: "⚙️",
     published: true,
     featured: false
