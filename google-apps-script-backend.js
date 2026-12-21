@@ -17,7 +17,7 @@
  * 4. Choose "New version" -> Click "Deploy".
  */
 
-const OWNER_EMAIL = "ownerflexora.ai@gmail.com";
+const OWNER_EMAIL = "flexora.ai@outlook.com";
 const SITE_NAME = "FlexoraAi";
 const SITE_URL = "https://flexora-ai.github.io";
 
