@@ -909,7 +909,29 @@ const tools = [
     startingPrice: 'Free tier; Pro from /month',
     icon: 'V',
     ease: 'Easy'
-  },];
+  },
+  {
+    id: 'hackaigc',
+    slug: 'hackaigc',
+    name: 'HackAIGC',
+    website: 'https://chat.hackaigc.com/',
+    cat: 'chat',
+    subcategory: 'All-in-One AI Platform',
+    tier: 2,
+    price: 'Freemium',
+    free: true,
+    isNew: true,
+    rating: 4.8,
+    verified: true,
+    featured: false,
+    desc: 'All-in-one AI platform for chat, image generation and editing, and AI video (text-to-video and image-to-video).',
+    features: ['AI conversational chat', 'AI image generation & editing', 'Text-to-video generation', 'Image-to-video generation', 'Free Starter plan'],
+    bestFor: ['Creators', 'Marketers', 'Founders', 'Everyday AI Users'],
+    startingPrice: 'Free Starter plan; paid plans available',
+    icon: 'H',
+    ease: 'Easy'
+  }
+];
 
 function toolCardHTML(t) {
   var domain = '';
