@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090F"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2DE2C8"/>
+      <stop offset="100%" stop-color="#4C7BFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="150" cy="120" r="240" fill="#2DE2C8" opacity="0.08"/>
+  <circle cx="1050" cy="520" r="260" fill="#4C7BFF" opacity="0.10"/>
+  <rect x="64" y="64" width="1072" height="502" rx="24" fill="#0F131D" stroke="#232838" stroke-width="2"/>
+  <rect x="110" y="120" width="240" height="38" rx="8" fill="#2DE2C8" opacity="0.14"/>
+  <text x="130" y="145" font-family="sans-serif" font-size="16" font-weight="700" fill="#2DE2C8">IMAGE &amp; PHOTO</text>
+  <text x="110" y="250" font-family="sans-serif" font-size="42" font-weight="800" fill="#F2F4FA">
+    <tspan x="110" dy="0">Best Free AI Face Swap Photo Editors</tspan>
+    <tspan x="110" dy="56"> in 2027 (Realistic &amp; Fast)</tspan>
+  </text>
+  <rect x="110" y="420" width="180" height="6" rx="3" fill="url(#acc)"/>
+  <text x="110" y="490" font-family="monospace" font-size="22" font-weight="700" fill="#8A90A6">FLEXORA.AI &bull; TESTED &amp; RANKED FOR 2027</text>
+</svg>
